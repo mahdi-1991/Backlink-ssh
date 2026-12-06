@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+*.key
+*.crt
+*.pem
+status.json
+ports.json
+client_id.txt
+.DS_Store
